@@ -1,0 +1,38 @@
+### All students
+GET http://localhost:8080/api/students
+
+### Student by ID
+GET http://localhost:8080/api/students/1
+
+### Filter by name
+GET http://localhost:8080/api/students?name=john
+
+### Create student (201)
+POST http://localhost:8080/api/students
+Content-Type: application/json
+
+{"name": "Maria Nowak", "email": "maria@example.com", "course": "Cybersecurity"}
+
+### Update student (200)
+PUT http://localhost:8080/api/students/1
+Content-Type: application/json
+
+{"name": "John Smith", "email": "john.new@example.com", "course": "Data Science"}
+
+### Delete student (204)
+DELETE http://localhost:8080/api/students/2
+
+### Not found (404)
+GET http://localhost:8080/api/students/999
+
+### Bad request (400)
+POST http://localhost:8080/api/students
+Content-Type: application/json
+
+{"name": "", "email": "x@example.com", "course": "IT"}
+
+### Application info
+GET http://localhost:8080/api/info
+
+### Statistics (partner's endpoint)
+GET http://localhost:8080/api/students/statistics
