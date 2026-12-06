@@ -127,5 +127,5 @@ error response and the statistics endpoint.
 
 ## Pull Requests
 
-- Partner's PR to this repository (statistics endpoint): _add link_
-- My PR to partner's repository: _add link_
+- Partner's PR to this repository (statistics endpoint): https://github.com/vistula-team-project-72661/First-Java-CRUD-REST/pull/1
+- My PR to partner's repository: https://github.com/vistula-team-project-71604/First-Java-CRUD-REST/pull/1
